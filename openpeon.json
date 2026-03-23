@@ -1,9 +1,9 @@
 {
   "cesp_version": "1.0",
   "name": "peon-gothic",
-  "display_name": "Peon Gothic",
+  "display_name": "Gothic 2 (Bezimienny)",
   "version": "1.0.0",
-  "description": "Gothic 2 sound pack for Peon",
+  "description": "Gothic 2 Nameless Hero sound pack for Peon Ping",
   "author": {
     "name": "Robert Harezlak",
     "github": "rxbsxn"
