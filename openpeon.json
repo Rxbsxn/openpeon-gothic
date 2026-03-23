@@ -1,0 +1,58 @@
+{
+  "cesp_version": "1.0",
+  "name": "peon-gothic",
+  "display_name": "Peon Gothic",
+  "version": "1.0.0",
+  "description": "Gothic 2 sound pack for Peon",
+  "author": {
+    "name": "Robert Harezlak",
+    "github": "rxbsxn"
+  },
+  "license": "CC-BY-NC-4.0",
+  "language": "pl",
+  "categories": {
+    "session.start": {
+      "sounds": [
+        { "file": "sounds/jak_leci.mp3", "label": "Jak leci?" },
+        { "file": "sounds/czego_chcesz.mp3", "label": "Czego chcesz?" },
+        { "file": "sounds/jestem_tu_nowy.mp3", "label": "Jestem tu nowy" }
+      ]
+    },
+    "task.acknowledge": {
+      "sounds": [
+        { "file": "sounds/zaczynajmy.mp3", "label": "Zaczynajmy" },
+        { "file": "sounds/oczywiscie.mp3", "label": "Oczywiscie" },
+				{ "file": "sounds/tak.mp3", "label": "Tak" },
+				{ "file": "sounds/ile_mi_za_to_zaplacisz.mp3", "label": "Ile mi za to zapłacisz?" },
+				{ "file": "sounds/chwileczke_a_co_z_nagroda.mp3", "label": "Chwileczkę, a co z nagrodą?" },
+				{ "file": "sounds/zobacze_co_da_sie_zrobic.mp3", "label": "Zobaczę, co da się zrobić" }
+      ]
+    },
+    "task.complete": {
+      "sounds": [
+        { "file": "sounds/mam_dla_ciebie_pieniadze.mp3", "label": "Mam dla ciebie pieniądze" },
+        { "file": "sounds/oto_moj_wklad.mp3", "label": "Oto mój wkład" }
+      ]
+    },
+    "task.error": {
+      "sounds": [
+        { "file": "sounds/pocaluj_mnie_w_dupe.mp3", "label": "Pocałuj mnie w dupę" },
+				{ "file": "sounds/nie.mp3", "label": "Nie" }
+      ]
+    },
+    "input.required": {
+      "sounds": [
+        { "file": "sounds/dokad_prowadzi_ta_sciezka.mp3", "label": "Dokąd prowadzi ta ścieżka?" },
+        { "file": "sounds/co_zamierzasz_robic_dalej.mp3", "label": "Co zamierzasz robić dalej?" },
+        { "file": "sounds/cholera_sam_nie_wiem.mp3", "label": "Cholera, sam nie wiem" }
+      ]
+    },
+		"resource.limit": {
+			"sounds": [
+				{ "file": "sounds/zadam_zwrotu_pieniedzy.mp3", "label": "Zadam zwrotu pieniędzy" },
+				{ "file": "sounds/swietnie_swiatynia_stracila_teraz_swoja_moc.mp3", "label": "Świetnie, świątynia stracila teraz swoją moc" }
+
+			]
+		}
+  }
+}
